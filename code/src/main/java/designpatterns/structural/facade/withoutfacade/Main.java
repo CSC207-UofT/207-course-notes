@@ -29,7 +29,8 @@ public class Main {
     System.out.println("Sample bill created in main.");
 
     // interact directly with the subsystems to issue the bill
-    calculator.calculateTotal(bill);
+    double totalPrice = calculator.calculateTotal(bill);
+    bill.setTotal(totalPrice);
     logger.log(bill);
     printer.print(bill);
   }
